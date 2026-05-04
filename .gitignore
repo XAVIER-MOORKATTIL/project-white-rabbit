@@ -1,0 +1,12 @@
+# THE ARCHITECT'S BLINDSPOT
+node_modules/
+.env
+.DS_Store
+build/
+dist/
+
+# OMEGA-PROTOCOL EXCLUSIONS
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vercel
